@@ -928,7 +928,7 @@ plt.show()
 
 
     
-![png](Lauren_Fyle_Project_1_CS3130_files/Lauren_Fyle_Project_1_CS3130_22_0.png)
+![png](project_graphs/Lauren_Fyle_Project_1_CS3130_22_0.png)
     
 
 
@@ -1217,7 +1217,7 @@ plt.show()
 
 
     
-![png](Lauren_Fyle_Project_1_CS3130_files/Lauren_Fyle_Project_1_CS3130_31_1.png)
+![png](project_graphs/Lauren_Fyle_Project_1_CS3130_31_1.png)
     
 
 
